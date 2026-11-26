@@ -1,8 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <data>
     <AU_TRANSACTION>
-        <au_advanced><![CDATA[1]]></au_advanced>
+        <au_loggingLevel><![CDATA[ERROR]]></au_loggingLevel>
+        <au_groupOwner><![CDATA[IndigoGroup:192168001075148181566048300002]]></au_groupOwner>
+        <au_recoverable><![CDATA[0]]></au_recoverable>
+        <au_id><![CDATA[010000001015179266606907200014]]></au_id>
+        <au_priority><![CDATA[REAL_TIME_PROCESSING]]></au_priority>
+        <au_entityName><![CDATA[SG_PF_LAN_to_SFTP_JSON_to_XML_Success_Test2]]></au_entityName>
+        <au_retainVarXml><![CDATA[1]]></au_retainVarXml>
+        <au_OldFlowDescriptor><![CDATA[null]]></au_OldFlowDescriptor>
+        <au_connectDashboardLogging><![CDATA[1]]></au_connectDashboardLogging>
+        <au_modifiedDate><![CDATA[2026-11-26T20:23:08]]></au_modifiedDate>
+        <au_activeFlag><![CDATA[1]]></au_activeFlag>
+        <au_userOwner><![CDATA[IndigoUser:11795723123248]]></au_userOwner>
         <au_childFlows><![CDATA[null]]></au_childFlows>
+        <au_version><![CDATA[1]]></au_version>
+        <au_comments><![CDATA[null]]></au_comments>
+        <au_modifiedBy><![CDATA[IndigoUser:127000000001107055536473900001]]></au_modifiedBy>
+        <au_description><![CDATA[SG_PF_LAN_to_SFTP_JSON_to_XML_Success_Test2]]></au_description>
+        <au_advanced><![CDATA[1]]></au_advanced>
+        <au_activeVersion><![CDATA[1]]></au_activeVersion>
+        <au_synchronized><![CDATA[0]]></au_synchronized>
+        <au_repositoryAction><![CDATA[S]]></au_repositoryAction>
+        <au_realTimeConfiguration><![CDATA[1]]></au_realTimeConfiguration>
+        <au_creationDate><![CDATA[2026-10-22T10:47:49]]></au_creationDate>
+        <au_templateName><![CDATA[Process Designer]]></au_templateName>
+        <au_trackVariables><![CDATA[<?xml version="1.0"?><Variables></Variables>]]></au_trackVariables>
+        <au_previousVersion><![CDATA[]]></au_previousVersion>
         <au_flowDescriptor><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <AdeptiaPE xmlns="jelly:com.werken.blissed.jelly.BlissedTagLibrary" xmlns:version="4.7" xmlns:j="jelly:core" xmlns:abpm="jelly:com.adeptia.indigo.jelly.IndigoTagLibrary" xmlns:pd="jelly:com.adeptia.indigo.pd.ProcessDesignerTagLibrary">
    <process name="mainProcess" start="startState" var="mainProcess">
@@ -113,15 +137,8 @@
    </process>
 </AdeptiaPE>
 ]]></au_flowDescriptor>
-        <au_modifiedDate><![CDATA[2026-10-22T10:47:49]]></au_modifiedDate>
-        <au_creationDate><![CDATA[2026-10-22T10:47:49]]></au_creationDate>
-        <au_userOwner><![CDATA[IndigoUser:11795723123248]]></au_userOwner>
-        <au_priority><![CDATA[REAL_TIME_PROCESSING]]></au_priority>
-        <au_entityName><![CDATA[SG_PF_LAN_to_SFTP_JSON_to_XML_Success]]></au_entityName>
-        <au_previousVersion><![CDATA[]]></au_previousVersion>
-        <au_id><![CDATA[010000001015179266606907200014]]></au_id>
-        <au_revision><![CDATA[null]]></au_revision>
-        <au_projectOwner><![CDATA[Project:11484550701988]]></au_projectOwner>
+        <au_dataEncryptionAtRest><![CDATA[useGlobalPolicy]]></au_dataEncryptionAtRest>
+        <au_permissionMask><![CDATA[770]]></au_permissionMask>
         <au_webPdXml><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:ap="http://adeptia.com/schema/bpmn/ap" xmlns:bioc="http://bpmn.io/schema/bpmn/biocolor/1.0" id="sample-diagram" targetNamespace="http://bpmn.io/schema/bpmn" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd">
   <bpmn2:process id="mainProcess" isExecutable="false">
@@ -148,7 +165,7 @@
           <ap:attribute name="uiType">[ABPM_._ESCAPE_._CDATA_._START]LanFileSource[ABPM_._ESCAPE_._CDATA_._END]</ap:attribute>
         </ap:node>
         <ap:streams>
-          <ap:stream id="stream_1u5be2f" name="SG_LAN_Src_JSON_valid" consumer="Task_12u1rz1" source="Task_0eoarht" error="false" visible="false" dataObjectReferenceId="" />
+          <ap:stream name="SG_LAN_Src_JSON_valid" id="stream_1u5be2f" dataObjectReferenceId="" consumer="Task_12u1rz1" error="false" visible="false" source="Task_0eoarht" />
         </ap:streams>
         <ap:properties>
           <ap:property name="restartTriesCount">[ABPM_._ESCAPE_._CDATA_._START]0[ABPM_._ESCAPE_._CDATA_._END]</ap:property>
@@ -177,7 +194,7 @@
           <ap:attribute name="uiType">[ABPM_._ESCAPE_._CDATA_._START]JSONSchema[ABPM_._ESCAPE_._CDATA_._END]</ap:attribute>
         </ap:node>
         <ap:streams>
-          <ap:stream id="stream_1lchnrp" name="SG_JSON_Layout_Order" consumer="Task_0gquelq" source="Task_12u1rz1" error="false" visible="false" dataObjectReferenceId="" />
+          <ap:stream name="SG_JSON_Layout_Order" id="stream_1lchnrp" dataObjectReferenceId="" consumer="Task_0gquelq" error="false" visible="false" source="Task_12u1rz1" />
         </ap:streams>
         <ap:properties>
           <ap:property name="restartTriesCount">[ABPM_._ESCAPE_._CDATA_._START]0[ABPM_._ESCAPE_._CDATA_._END]</ap:property>
@@ -231,7 +248,7 @@
     <bpmn2:task id="Task_19h1ulm" name="SG_XML_Layout_Order">
       <bpmn2:extensionElements>
         <ap:streams>
-          <ap:stream id="stream_0h8fvmv" name="SG_XML_Layout_Order" consumer="Task_1gbglgu" source="Task_19h1ulm" error="false" visible="false" dataObjectReferenceId="" />
+          <ap:stream name="SG_XML_Layout_Order" id="stream_0h8fvmv" dataObjectReferenceId="" consumer="Task_1gbglgu" error="false" visible="false" source="Task_19h1ulm" />
         </ap:streams>
         <ap:node>
           <ap:attribute name="label">[ABPM_._ESCAPE_._CDATA_._START]SG_XML_Layout_Order[ABPM_._ESCAPE_._CDATA_._END]</ap:attribute>
@@ -370,7 +387,7 @@
           <dc:Bounds x="1258.5" y="262" width="0" height="12" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="SequenceFlow_04o37gv_di" bpmnElement="SequenceFlow_04o37gv" bioc:stroke="#008000">
+      <bpmndi:BPMNEdge id="SequenceFlow_04o37gv_di" bpmnElement="SequenceFlow_04o37gv" bioc:stroke="#808080">
         <di:waypoint x="1422" y="283" />
         <di:waypoint x="1531" y="283" />
         <bpmndi:BPMNLabel>
@@ -381,26 +398,9 @@
   </bpmndi:BPMNDiagram>
 </bpmn2:definitions>
 ]]></au_webPdXml>
-        <au_loggingLevel><![CDATA[ERROR]]></au_loggingLevel>
-        <au_activeFlag><![CDATA[1]]></au_activeFlag>
-        <au_description><![CDATA[SG_PF_LAN_to_SFTP_JSON_to_XML_Success]]></au_description>
-        <au_modifiedBy><![CDATA[IndigoUser:11795723123248]]></au_modifiedBy>
+        <au_revision><![CDATA[bf514e7e4a01734171a44c98004f4fc76eb13a4c]]></au_revision>
+        <au_projectOwner><![CDATA[Project:11484550701988]]></au_projectOwner>
         <au_logRetentionAction><![CDATA[N]]></au_logRetentionAction>
-        <au_recoverable><![CDATA[0]]></au_recoverable>
-        <au_version><![CDATA[1]]></au_version>
-        <au_repositoryAction><![CDATA[S]]></au_repositoryAction>
-        <au_retainVarXml><![CDATA[1]]></au_retainVarXml>
-        <au_permissionMask><![CDATA[770]]></au_permissionMask>
-        <au_activeVersion><![CDATA[1]]></au_activeVersion>
-        <au_comments><![CDATA[null]]></au_comments>
-        <au_groupOwner><![CDATA[IndigoGroup:192168001075148181566048300002]]></au_groupOwner>
-        <au_synchronized><![CDATA[0]]></au_synchronized>
-        <au_connectDashboardLogging><![CDATA[1]]></au_connectDashboardLogging>
-        <au_OldFlowDescriptor><![CDATA[null]]></au_OldFlowDescriptor>
-        <au_trackVariables><![CDATA[<?xml version="1.0"?><Variables></Variables>]]></au_trackVariables>
-        <au_realTimeConfiguration><![CDATA[1]]></au_realTimeConfiguration>
-        <au_templateName><![CDATA[Process Designer]]></au_templateName>
-        <au_dataEncryptionAtRest><![CDATA[useGlobalPolicy]]></au_dataEncryptionAtRest>
     </AU_TRANSACTION>
     <columnInfo dbtype="4">
         <column name="au_id" type="12"/>
